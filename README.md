@@ -20,24 +20,6 @@ Este projeto é um aplicativo desenvolvido em React Native utilizando Expo. Ele 
 - AsyncStorage
 - Components do React Native (FlatList, Modal, Image, Button)
 
-## Estrutura de Pastas
-
-src/
-  components/
-    CatModal.tsx
-  context/
-    FavoritesContext.tsx
-  navigation/
-    AppNavigator.tsx
-  screens/
-    HomeScreen.tsx
-    SettingsScreen.tsx
-    TabAScreen.tsx
-    TabBScreen.tsx
-  storage/
-    storage.ts
-App.tsx
-
 ## Como Executar
 
 1. Instale as dependências:
